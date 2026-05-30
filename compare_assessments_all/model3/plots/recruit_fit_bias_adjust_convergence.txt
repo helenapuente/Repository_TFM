@@ -1,0 +1,19 @@
+$par
+[1] 1982.0000000 1990.0965540 2021.5102578 2029.4450463    0.9013398
+
+$objective
+[1] 0.04297211
+
+$convergence
+[1] 0
+
+$iterations
+[1] 47
+
+$evaluations
+function gradient 
+      93      267 
+
+$message
+[1] "X-convergence (3)"
+

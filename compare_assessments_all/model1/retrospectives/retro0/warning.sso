@@ -1,0 +1,11 @@
+Warning 1 : Forecast=0 or -1, so rest of forecast file will not be read and can be omitted;
+Warning 2 : bias adjustment ramp extends into forecast; biasadj set to 0.0 internally for forecast years
+Warning 3 Adjustment: Adjusted selparm out of base parm bounds. Phase: 5; Inter: 383; fleet: 5; base_parm#: 2; y: 2023; min: -2.25; max: 2; base: -1.5 timevary_val: -2.40784  Age_DblN_top_logit_commercial(1)
+Warning 4 Adjustment: Adjusted selparm out of base parm bounds. Phase: 5; Inter: 383; fleet: 5; base_parm#: 2; y: 2024; min: -2.25; max: 2; base: -1.5 timevary_val: -2.44512  Age_DblN_top_logit_commercial(1)
+Warning 5 Adjustment: Adjusted selparm out of base parm bounds. Phase: 5; Inter: 853; fleet: 5; base_parm#: 2; y: 2023; min: -2.25; max: 2; base: -1.5 timevary_val: -2.40784  Age_DblN_top_logit_commercial(1)
+Warning 6 Adjustment: Adjusted selparm out of base parm bounds. Phase: 5; Inter: 853; fleet: 5; base_parm#: 2; y: 2024; min: -2.25; max: 2; base: -1.5 timevary_val: -2.44512  Age_DblN_top_logit_commercial(1)
+Note 1 Information: A revised protocol for the Fcast_yr specification is available and recommended.
+Warning 7 Adjustment: Adjusted selparm out of base parm bounds. Phase: 5; Inter: 853; fleet: 5; base_parm#: 2; y: 2023; min: -2.25; max: 2; base: -1.5 timevary_val: -2.40784  Age_DblN_top_logit_commercial(1)
+Warning 8 Adjustment: Adjusted selparm out of base parm bounds. Phase: 5; Inter: 853; fleet: 5; base_parm#: 2; y: 2024; min: -2.25; max: 2; base: -1.5 timevary_val: -2.44512  Age_DblN_top_logit_commercial(1)
+Note 2 Information:  N parameters that are on or within 1% of min-max bound: 1; check results, variance may be suspect
+ 8 warnings  and 2 notes 

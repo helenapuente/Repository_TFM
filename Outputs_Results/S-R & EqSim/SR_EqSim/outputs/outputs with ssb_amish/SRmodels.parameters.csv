@@ -1,0 +1,9 @@
+"","Ricker","Hockey-Stick","Beverton-Holt"
+"weight a",584.948,11.268,12631.3
+"weight b",0.011,344.825,131.859
+"comb.weight a",870.907,11.063,12631.3
+"comb.weight b",0.012,344.477,131.859
+"stochastic a",396.504,11.79,13095285094.299
+"stochastic b",0.01,321.988,3495321.722
+"deterministic a",428.064,11.374,14792107321.22
+"deterministic b",0.01,326.969,3977547.855

@@ -1,0 +1,19 @@
+$par
+[1] 1981.1302290 1986.6026687 2022.5527460 2031.2748322    0.9643678
+
+$objective
+[1] 0.05192853
+
+$convergence
+[1] 0
+
+$iterations
+[1] 35
+
+$evaluations
+function gradient 
+      42      203 
+
+$message
+[1] "both X-convergence and relative convergence (5)"
+
